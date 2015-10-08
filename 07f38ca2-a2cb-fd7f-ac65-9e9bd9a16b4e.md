@@ -12,6 +12,18 @@ Optional. Specifies a GIF, JPEG or PNG image that can be displayed with the chan
 public RssImage Image { get; set; }
 ```
 
+**C#**<br />
+``` C#
+public RssImage Image { get; set; }
+```
+
+**VB**<br />
+``` VB
+Public Property Image As RssImage
+	Get
+	Set
+```
+
 **VB**<br />
 ``` VB
 Public Property Image As RssImage
@@ -26,6 +38,21 @@ property RssImage^ Image {
 	RssImage^ get ();
 	void set (RssImage^ value);
 }
+```
+
+**C++**<br />
+``` C++
+public:
+property RssImage^ Image {
+	RssImage^ get ();
+	void set (RssImage^ value);
+}
+```
+
+**F#**<br />
+``` F#
+member Image : RssImage with get, set
+
 ```
 
 **F#**<br />

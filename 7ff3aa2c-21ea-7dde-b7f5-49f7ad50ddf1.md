@@ -12,6 +12,16 @@ Namespace table to use for serializing and deserializing XML.
 protected XmlSerializerNamespaces GlobalNamespaces
 ```
 
+**C#**<br />
+``` C#
+protected XmlSerializerNamespaces GlobalNamespaces
+```
+
+**VB**<br />
+``` VB
+Protected GlobalNamespaces As XmlSerializerNamespaces
+```
+
 **VB**<br />
 ``` VB
 Protected GlobalNamespaces As XmlSerializerNamespaces
@@ -21,6 +31,17 @@ Protected GlobalNamespaces As XmlSerializerNamespaces
 ``` C++
 protected:
 XmlSerializerNamespaces^ GlobalNamespaces
+```
+
+**C++**<br />
+``` C++
+protected:
+XmlSerializerNamespaces^ GlobalNamespaces
+```
+
+**F#**<br />
+``` F#
+val mutable GlobalNamespaces: XmlSerializerNamespaces
 ```
 
 **F#**<br />

@@ -16,6 +16,22 @@ where TEntity : class
 
 ```
 
+**C#**<br />
+``` C#
+public TEntity Deserialize<TEntity>(
+	Stream xmlStream
+)
+where TEntity : class
+
+```
+
+**VB**<br />
+``` VB
+Public Function Deserialize(Of TEntity As Class) ( 
+	xmlStream As Stream
+) As TEntity
+```
+
 **VB**<br />
 ``` VB
 Public Function Deserialize(Of TEntity As Class) ( 
@@ -31,6 +47,23 @@ where TEntity : ref class
 TEntity Deserialize(
 	Stream^ xmlStream
 )
+```
+
+**C++**<br />
+``` C++
+public:
+generic<typename TEntity>
+where TEntity : ref class
+TEntity Deserialize(
+	Stream^ xmlStream
+)
+```
+
+**F#**<br />
+``` F#
+member Deserialize : 
+        xmlStream : Stream -> 'TEntity  when 'TEntity : not struct
+
 ```
 
 **F#**<br />

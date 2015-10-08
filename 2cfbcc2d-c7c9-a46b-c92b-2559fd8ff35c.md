@@ -14,6 +14,18 @@ where TContract : class
 
 ```
 
+**C#**<br />
+``` C#
+bool IsRegistered<TContract>()
+where TContract : class
+
+```
+
+**VB**<br />
+``` VB
+Function IsRegistered(Of TContract As Class) As Boolean
+```
+
 **VB**<br />
 ``` VB
 Function IsRegistered(Of TContract As Class) As Boolean
@@ -24,6 +36,19 @@ Function IsRegistered(Of TContract As Class) As Boolean
 generic<typename TContract>
 where TContract : ref class
 bool IsRegistered()
+```
+
+**C++**<br />
+``` C++
+generic<typename TContract>
+where TContract : ref class
+bool IsRegistered()
+```
+
+**F#**<br />
+``` F#
+abstract IsRegistered : unit -> bool  when 'TContract : not struct
+
 ```
 
 **F#**<br />

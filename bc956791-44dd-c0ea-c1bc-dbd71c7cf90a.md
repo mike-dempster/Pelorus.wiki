@@ -12,6 +12,18 @@ A string that uniquely identifies the item. More info at http://cyber.law.harvar
 public string GloballyUniqueIdentifier { get; set; }
 ```
 
+**C#**<br />
+``` C#
+public string GloballyUniqueIdentifier { get; set; }
+```
+
+**VB**<br />
+``` VB
+Public Property GloballyUniqueIdentifier As String
+	Get
+	Set
+```
+
 **VB**<br />
 ``` VB
 Public Property GloballyUniqueIdentifier As String
@@ -26,6 +38,21 @@ property String^ GloballyUniqueIdentifier {
 	String^ get ();
 	void set (String^ value);
 }
+```
+
+**C++**<br />
+``` C++
+public:
+property String^ GloballyUniqueIdentifier {
+	String^ get ();
+	void set (String^ value);
+}
+```
+
+**F#**<br />
+``` F#
+member GloballyUniqueIdentifier : string with get, set
+
 ```
 
 **F#**<br />

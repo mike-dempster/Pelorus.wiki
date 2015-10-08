@@ -17,6 +17,26 @@ public void Serialize(
 )
 ```
 
+**C#**<br />
+``` C#
+public void Serialize(
+	XmlWriter xmlWriter,
+	Object o,
+	XmlSerializerNamespaces namespaces,
+	string encodingStyle
+)
+```
+
+**VB**<br />
+``` VB
+Public Sub Serialize ( 
+	xmlWriter As XmlWriter,
+	o As Object,
+	namespaces As XmlSerializerNamespaces,
+	encodingStyle As String
+)
+```
+
 **VB**<br />
 ``` VB
 Public Sub Serialize ( 
@@ -36,6 +56,27 @@ void Serialize(
 	XmlSerializerNamespaces^ namespaces, 
 	String^ encodingStyle
 )
+```
+
+**C++**<br />
+``` C++
+public:
+void Serialize(
+	XmlWriter^ xmlWriter, 
+	Object^ o, 
+	XmlSerializerNamespaces^ namespaces, 
+	String^ encodingStyle
+)
+```
+
+**F#**<br />
+``` F#
+member Serialize : 
+        xmlWriter : XmlWriter * 
+        o : Object * 
+        namespaces : XmlSerializerNamespaces * 
+        encodingStyle : string -> unit 
+
 ```
 
 **F#**<br />

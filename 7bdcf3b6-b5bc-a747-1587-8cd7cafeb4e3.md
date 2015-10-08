@@ -12,6 +12,18 @@ Indicates the RSS version used by the RSS Feed.
 public string Version { get; set; }
 ```
 
+**C#**<br />
+``` C#
+public string Version { get; set; }
+```
+
+**VB**<br />
+``` VB
+Public Property Version As String
+	Get
+	Set
+```
+
 **VB**<br />
 ``` VB
 Public Property Version As String
@@ -26,6 +38,21 @@ property String^ Version {
 	String^ get ();
 	void set (String^ value);
 }
+```
+
+**C++**<br />
+``` C++
+public:
+property String^ Version {
+	String^ get ();
+	void set (String^ value);
+}
+```
+
+**F#**<br />
+``` F#
+member Version : string with get, set
+
 ```
 
 **F#**<br />

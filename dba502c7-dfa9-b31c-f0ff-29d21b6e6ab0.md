@@ -14,6 +14,20 @@ public virtual IEnumerable<TEntity> GetAll(
 )
 ```
 
+**C#**<br />
+``` C#
+public virtual IEnumerable<TEntity> GetAll(
+	Expression<Func<TEntity, bool>> predicate
+)
+```
+
+**VB**<br />
+``` VB
+Public Overridable Function GetAll ( 
+	predicate As Expression(Of Func(Of TEntity, Boolean))
+) As IEnumerable(Of TEntity)
+```
+
 **VB**<br />
 ``` VB
 Public Overridable Function GetAll ( 
@@ -27,6 +41,22 @@ public:
 virtual IEnumerable<TEntity>^ GetAll(
 	Expression<Func<TEntity, bool>^>^ predicate
 )
+```
+
+**C++**<br />
+``` C++
+public:
+virtual IEnumerable<TEntity>^ GetAll(
+	Expression<Func<TEntity, bool>^>^ predicate
+)
+```
+
+**F#**<br />
+``` F#
+abstract GetAll : 
+        predicate : Expression<Func<'TEntity, bool>> -> IEnumerable<'TEntity> 
+override GetAll : 
+        predicate : Expression<Func<'TEntity, bool>> -> IEnumerable<'TEntity> 
 ```
 
 **F#**<br />

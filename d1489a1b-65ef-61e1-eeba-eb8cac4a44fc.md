@@ -15,6 +15,23 @@ public static decimal GetDecimal(
 )
 ```
 
+**C#**<br />
+``` C#
+public static decimal GetDecimal(
+	this IDataRecord reader,
+	string name
+)
+```
+
+**VB**<br />
+``` VB
+<ExtensionAttribute>
+Public Shared Function GetDecimal ( 
+	reader As IDataRecord,
+	name As String
+) As Decimal
+```
+
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
@@ -32,6 +49,25 @@ static Decimal GetDecimal(
 	IDataRecord^ reader, 
 	String^ name
 )
+```
+
+**C++**<br />
+``` C++
+public:
+[ExtensionAttribute]
+static Decimal GetDecimal(
+	IDataRecord^ reader, 
+	String^ name
+)
+```
+
+**F#**<br />
+``` F#
+[<ExtensionAttribute>]
+static member GetDecimal : 
+        reader : IDataRecord * 
+        name : string -> decimal 
+
 ```
 
 **F#**<br />

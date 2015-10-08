@@ -12,6 +12,18 @@ The channel being served by the RSS Feed.
 public RssChannel Channel { get; set; }
 ```
 
+**C#**<br />
+``` C#
+public RssChannel Channel { get; set; }
+```
+
+**VB**<br />
+``` VB
+Public Property Channel As RssChannel
+	Get
+	Set
+```
+
 **VB**<br />
 ``` VB
 Public Property Channel As RssChannel
@@ -26,6 +38,21 @@ property RssChannel^ Channel {
 	RssChannel^ get ();
 	void set (RssChannel^ value);
 }
+```
+
+**C++**<br />
+``` C++
+public:
+property RssChannel^ Channel {
+	RssChannel^ get ();
+	void set (RssChannel^ value);
+}
+```
+
+**F#**<br />
+``` F#
+member Channel : RssChannel with get, set
+
 ```
 
 **F#**<br />

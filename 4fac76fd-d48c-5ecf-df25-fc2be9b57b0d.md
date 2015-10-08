@@ -12,6 +12,18 @@ The size of the media object in bytes.
 public long Length { get; set; }
 ```
 
+**C#**<br />
+``` C#
+public long Length { get; set; }
+```
+
+**VB**<br />
+``` VB
+Public Property Length As Long
+	Get
+	Set
+```
+
 **VB**<br />
 ``` VB
 Public Property Length As Long
@@ -26,6 +38,21 @@ property long long Length {
 	long long get ();
 	void set (long long value);
 }
+```
+
+**C++**<br />
+``` C++
+public:
+property long long Length {
+	long long get ();
+	void set (long long value);
+}
+```
+
+**F#**<br />
+``` F#
+member Length : int64 with get, set
+
 ```
 
 **F#**<br />

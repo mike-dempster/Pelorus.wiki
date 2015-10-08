@@ -15,6 +15,23 @@ public static byte GetByte(
 )
 ```
 
+**C#**<br />
+``` C#
+public static byte GetByte(
+	this IDataRecord reader,
+	string name
+)
+```
+
+**VB**<br />
+``` VB
+<ExtensionAttribute>
+Public Shared Function GetByte ( 
+	reader As IDataRecord,
+	name As String
+) As Byte
+```
+
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
@@ -32,6 +49,25 @@ static unsigned char GetByte(
 	IDataRecord^ reader, 
 	String^ name
 )
+```
+
+**C++**<br />
+``` C++
+public:
+[ExtensionAttribute]
+static unsigned char GetByte(
+	IDataRecord^ reader, 
+	String^ name
+)
+```
+
+**F#**<br />
+``` F#
+[<ExtensionAttribute>]
+static member GetByte : 
+        reader : IDataRecord * 
+        name : string -> byte 
+
 ```
 
 **F#**<br />

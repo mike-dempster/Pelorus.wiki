@@ -15,6 +15,23 @@ public static float GetFloat(
 )
 ```
 
+**C#**<br />
+``` C#
+public static float GetFloat(
+	this IDataRecord reader,
+	string name
+)
+```
+
+**VB**<br />
+``` VB
+<ExtensionAttribute>
+Public Shared Function GetFloat ( 
+	reader As IDataRecord,
+	name As String
+) As Single
+```
+
 **VB**<br />
 ``` VB
 <ExtensionAttribute>
@@ -32,6 +49,25 @@ static float GetFloat(
 	IDataRecord^ reader, 
 	String^ name
 )
+```
+
+**C++**<br />
+``` C++
+public:
+[ExtensionAttribute]
+static float GetFloat(
+	IDataRecord^ reader, 
+	String^ name
+)
+```
+
+**F#**<br />
+``` F#
+[<ExtensionAttribute>]
+static member GetFloat : 
+        reader : IDataRecord * 
+        name : string -> float32 
+
 ```
 
 **F#**<br />

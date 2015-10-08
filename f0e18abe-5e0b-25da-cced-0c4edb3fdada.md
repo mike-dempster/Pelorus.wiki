@@ -12,6 +12,18 @@ Entity's primary key.
 public TKey Id { get; set; }
 ```
 
+**C#**<br />
+``` C#
+public TKey Id { get; set; }
+```
+
+**VB**<br />
+``` VB
+Public Property Id As TKey
+	Get
+	Set
+```
+
 **VB**<br />
 ``` VB
 Public Property Id As TKey
@@ -26,6 +38,21 @@ property TKey Id {
 	TKey get ();
 	void set (TKey value);
 }
+```
+
+**C++**<br />
+``` C++
+public:
+property TKey Id {
+	TKey get ();
+	void set (TKey value);
+}
+```
+
+**F#**<br />
+``` F#
+member Id : 'TKey with get, set
+
 ```
 
 **F#**<br />

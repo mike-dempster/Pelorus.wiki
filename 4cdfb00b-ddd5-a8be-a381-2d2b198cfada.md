@@ -12,6 +12,18 @@ Path to the service endpoint.
 public string Path { get; set; }
 ```
 
+**C#**<br />
+``` C#
+public string Path { get; set; }
+```
+
+**VB**<br />
+``` VB
+Public Property Path As String
+	Get
+	Set
+```
+
 **VB**<br />
 ``` VB
 Public Property Path As String
@@ -26,6 +38,21 @@ property String^ Path {
 	String^ get ();
 	void set (String^ value);
 }
+```
+
+**C++**<br />
+``` C++
+public:
+property String^ Path {
+	String^ get ();
+	void set (String^ value);
+}
+```
+
+**F#**<br />
+``` F#
+member Path : string with get, set
+
 ```
 
 **F#**<br />

@@ -15,6 +15,22 @@ public XmlSchemaPropertyConfiguration<T, TProperty> IsElement(
 )
 ```
 
+**C#**<br />
+``` C#
+public XmlSchemaPropertyConfiguration<T, TProperty> IsElement(
+	string elementName,
+	bool isNullable
+)
+```
+
+**VB**<br />
+``` VB
+Public Function IsElement ( 
+	elementName As String,
+	isNullable As Boolean
+) As XmlSchemaPropertyConfiguration(Of T, TProperty)
+```
+
 **VB**<br />
 ``` VB
 Public Function IsElement ( 
@@ -30,6 +46,23 @@ XmlSchemaPropertyConfiguration<T, TProperty>^ IsElement(
 	String^ elementName, 
 	bool isNullable
 )
+```
+
+**C++**<br />
+``` C++
+public:
+XmlSchemaPropertyConfiguration<T, TProperty>^ IsElement(
+	String^ elementName, 
+	bool isNullable
+)
+```
+
+**F#**<br />
+``` F#
+member IsElement : 
+        elementName : string * 
+        isNullable : bool -> XmlSchemaPropertyConfiguration<'T, 'TProperty> 
+
 ```
 
 **F#**<br />

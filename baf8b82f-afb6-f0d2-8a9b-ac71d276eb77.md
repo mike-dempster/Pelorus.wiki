@@ -16,6 +16,24 @@ public virtual Task<TEntity> UpdateAsync(
 )
 ```
 
+**C#**<br />
+``` C#
+public virtual Task<TEntity> UpdateAsync(
+	TEntity entity,
+	CancellationToken cancellationToken,
+	params Expression<Func<TEntity, Object>>[] modifiedProperties
+)
+```
+
+**VB**<br />
+``` VB
+Public Overridable Function UpdateAsync ( 
+	entity As TEntity,
+	cancellationToken As CancellationToken,
+	ParamArray modifiedProperties As Expression(Of Func(Of TEntity, Object))()
+) As Task(Of TEntity)
+```
+
 **VB**<br />
 ``` VB
 Public Overridable Function UpdateAsync ( 
@@ -33,6 +51,28 @@ virtual Task<TEntity>^ UpdateAsync(
 	CancellationToken cancellationToken, 
 	... array<Expression<Func<TEntity, Object^>^>^>^ modifiedProperties
 )
+```
+
+**C++**<br />
+``` C++
+public:
+virtual Task<TEntity>^ UpdateAsync(
+	TEntity entity, 
+	CancellationToken cancellationToken, 
+	... array<Expression<Func<TEntity, Object^>^>^>^ modifiedProperties
+)
+```
+
+**F#**<br />
+``` F#
+abstract UpdateAsync : 
+        entity : 'TEntity * 
+        cancellationToken : CancellationToken * 
+        modifiedProperties : Expression<Func<'TEntity, Object>>[] -> Task<'TEntity> 
+override UpdateAsync : 
+        entity : 'TEntity * 
+        cancellationToken : CancellationToken * 
+        modifiedProperties : Expression<Func<'TEntity, Object>>[] -> Task<'TEntity> 
 ```
 
 **F#**<br />

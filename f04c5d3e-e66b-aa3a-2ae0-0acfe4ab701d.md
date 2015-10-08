@@ -14,6 +14,20 @@ protected void ToView(
 )
 ```
 
+**C#**<br />
+``` C#
+protected void ToView(
+	string viewName
+)
+```
+
+**VB**<br />
+``` VB
+Protected Sub ToView ( 
+	viewName As String
+)
+```
+
 **VB**<br />
 ``` VB
 Protected Sub ToView ( 
@@ -27,6 +41,21 @@ protected:
 void ToView(
 	String^ viewName
 )
+```
+
+**C++**<br />
+``` C++
+protected:
+void ToView(
+	String^ viewName
+)
+```
+
+**F#**<br />
+``` F#
+member ToView : 
+        viewName : string -> unit 
+
 ```
 
 **F#**<br />
