@@ -540,6 +540,7 @@
       - [ExclusiveLock.Dispose Method](48850605-8722-8fab-4a20-02cc67800390)
         - [ExclusiveLock.Dispose Method](473b181d-d8fd-1c7f-f23e-69175eaaa75f)
         - [ExclusiveLock.Dispose Method (Boolean)](c5a3906b-4fe9-2745-cd47-46c907615728)
+      - [ExclusiveLock.ExclusionOwned Method](eb688ea7-e49d-47f6-e094-31319e9e766c)
   - [ProcessExclusiveLock Class](baa21ede-421b-2f68-5624-814ed8f718c0)
     - [ProcessExclusiveLock Constructor](709c8046-a44e-eedb-d034-3f1f7419a877)
     - [ProcessExclusiveLock Properties](53e92d7a-41e1-27d2-1db2-6e3c43d7dafd)
