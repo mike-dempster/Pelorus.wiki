@@ -75,7 +75,7 @@ member IsElement :
 
 
 #### Parameters
-&nbsp;<dl><dt>elementName</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />Name of the element that the proerty represents.</dd><dt>isNullable</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />Indicates if the element is nullable.</dd></dl>
+&nbsp;<dl><dt>elementName</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />Name of the element that the property represents.</dd><dt>isNullable</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/a28wyd50" target="_blank">System.Boolean</a><br />Indicates if the element is nullable.</dd></dl>
 
 #### Return Value
 Type: <a href="a985e3ce-1518-a4c9-21db-c6e6b710d235">XmlSchemaPropertyConfiguration</a>(<a href="a985e3ce-1518-a4c9-21db-c6e6b710d235">*T*</a>, <a href="a985e3ce-1518-a4c9-21db-c6e6b710d235">*TProperty*</a>)<br />The property's updated configuration.
