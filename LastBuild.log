@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<shfbBuild product="Sandcastle Help File Builder and Tools" version="2015.7.25.0" projectFile="C:\projects\pelorus\Pelorus.Documentation\Pelorus.Documentation.shfbproj" started="7/19/2016 3:55:42 PM">
+<shfbBuild product="Sandcastle Help File Builder and Tools" version="2015.7.25.0" projectFile="C:\projects\pelorus\Pelorus.Documentation\Pelorus.Documentation.shfbproj" started="7/19/2016 4:00:37 PM">
 <buildStep step="Initializing">
 Finding tools...
 The Sandcastle tools are located in &#39;C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\Tools\&#39;
@@ -52,12 +52,12 @@ Generating shared content files (en-US, English (United States))...
 </buildStep>
 <buildStep step="GenerateApiFilter">
 Generating API filter for MRefBuilder...
-    Last step completed in 00:00:00.0000
+    Last step completed in 00:00:00.0156
 </buildStep>
 <buildStep step="GenerateReflectionInfo">
 Generating reflection information...
 [C:\Program Files (x86)\MSBuild\14.0\bin\MSBuild.exe - GenerateRefInfo.proj]
-Build started 7/19/2016 3:55:45 PM.
+Build started 7/19/2016 4:00:40 PM.
 The target &quot;_ConvertPdbFiles&quot; listed in a BeforeTargets attribute at &quot;C:\Program Files (x86)\MSBuild\14.0\Microsoft.Common.targets\ImportAfter\Xamarin.Common.targets (34,37)&quot; does not exist in the project, and will be ignored.
 The target &quot;_CollectPdbFiles&quot; listed in an AfterTargets attribute at &quot;C:\Program Files (x86)\MSBuild\14.0\Microsoft.Common.targets\ImportAfter\Xamarin.Common.targets (34,70)&quot; does not exist in the project, and will be ignored.
 The target &quot;_CollectMdbFiles&quot; listed in a BeforeTargets attribute at &quot;C:\Program Files (x86)\MSBuild\14.0\Microsoft.Common.targets\ImportAfter\Xamarin.Common.targets (41,38)&quot; does not exist in the project, and will be ignored.
@@ -80,13 +80,13 @@ Done Building Project &quot;C:\projects\pelorus\Pelorus.Documentation\Help\Worki
 
 Build succeeded.
 
-Time Elapsed 00:00:04.99
-    Last step completed in 00:00:05.0562
+Time Elapsed 00:00:06.41
+    Last step completed in 00:00:06.4762
 </buildStep>
 <buildStep step="TransformReflectionInfo">
 Transforming reflection output...
 [C:\Program Files (x86)\MSBuild\14.0\bin\MSBuild.exe - TransformManifest.proj]
-Build started 7/19/2016 3:55:50 PM.
+Build started 7/19/2016 4:00:47 PM.
 Project &quot;C:\projects\pelorus\Pelorus.Documentation\Help\Working\TransformManifest.proj&quot; on node 1 (default targets).
 TransformManifest:
   XslTransform (v2015.7.25.0)
@@ -182,8 +182,8 @@ Done Building Project &quot;C:\projects\pelorus\Pelorus.Documentation\Help\Worki
 
 Build succeeded.
 
-Time Elapsed 00:00:00.98
-    Last step completed in 00:00:01.0675
+Time Elapsed 00:00:00.79
+    Last step completed in 00:00:00.8772
 </buildStep>
 <buildStep step="GenerateNamespaceSummaries">
 Generating namespace summary information...
@@ -201,7 +201,7 @@ Merging conceptual and additional tables of contents...
 <buildStep step="GenerateIntermediateTableOfContents">
 Generating intermediate table of contents file...
 [C:\Program Files (x86)\MSBuild\14.0\bin\MSBuild.exe - GenerateIntermediateTOC.proj]
-Build started 7/19/2016 3:55:51 PM.
+Build started 7/19/2016 4:00:47 PM.
 Project &quot;C:\projects\pelorus\Pelorus.Documentation\Help\Working\GenerateIntermediateTOC.proj&quot; on node 1 (default targets).
 GenerateIntermediateTOC:
   XslTransform (v2015.7.25.0)
@@ -214,12 +214,12 @@ Build succeeded.
 
 Time Elapsed 00:00:00.10
 Generating conceptual content intermediate TOC file...
-    Last step completed in 00:00:00.1719
+    Last step completed in 00:00:00.1406
 </buildStep>
 <buildStep step="CreateBuildAssemblerConfigs">
 Creating Sandcastle configuration files...
     sandcastle.config
-    Last step completed in 00:00:00.3594
+    Last step completed in 00:00:00.2969
 </buildStep>
 <buildStep step="MergeCustomConfigs">
 Merging custom build component configurations
@@ -229,7 +229,7 @@ C:\projects\pelorus\Pelorus.Documentation\Help\Working\sandcastle.config
 <buildStep step="BuildReferenceTopics">
 Building reference help topics...
 [C:\Program Files (x86)\MSBuild\14.0\bin\MSBuild.exe - BuildReferenceTopics.proj]
-Build started 7/19/2016 3:55:52 PM.
+Build started 7/19/2016 4:00:48 PM.
 Project &quot;C:\projects\pelorus\Pelorus.Documentation\Help\Working\BuildReferenceTopics.proj&quot; on node 1 (default targets).
 BuildReferenceTopics:
   BuildAssembler (v2015.7.25.0)
@@ -254,12 +254,12 @@ Done Building Project &quot;C:\projects\pelorus\Pelorus.Documentation\Help\Worki
 
 Build succeeded.
 
-Time Elapsed 00:01:08.81
-    Last step completed in 00:01:08.9654
+Time Elapsed 00:01:32.76
+    Last step completed in 00:01:32.8746
 </buildStep>
 <buildStep step="CombiningIntermediateTocFiles">
 Combining conceptual and API intermediate TOC files...
-    Last step completed in 00:00:00.0156
+    Last step completed in 00:00:00.0000
 </buildStep>
 <buildStep step="CopyStandardHelpContent">
 Copying standard help content...
@@ -304,7 +304,7 @@ C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\M
 C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\static.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\static.gif
 C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\xna.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\xna.gif
 C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\MarkdownContent\_Footer.md -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\_Footer.md
-    Last step completed in 00:00:00.1875
+    Last step completed in 00:00:00.1719
 </buildStep>
 <buildStep step="GenerateHelpFormatTableOfContents">
 Executing informational Generate Table of Contents build step for plug-ins (not used for Markdown)
@@ -322,7 +322,7 @@ Generating markdown content...
   Copying content to output folder...
   Copied 500 files
   Finished copying 687 files
-    Last step completed in 00:00:01.2491
+    Last step completed in 00:00:01.1136
 </buildStep>
 <buildStep step="CleanIntermediates">
 Removing intermediate files...
@@ -330,7 +330,7 @@ Removing intermediate files...
 </buildStep>
 <buildStep step="Completed">
 
-Build completed successfully at 7/19/2016 3:57:02 PM.  Total time: 00:01:19.9334
+Build completed successfully at 7/19/2016 4:02:22 PM.  Total time: 00:01:45.4041
 
 </buildStep>
 </shfbBuild>
