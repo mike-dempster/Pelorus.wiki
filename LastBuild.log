@@ -1,0 +1,336 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shfbBuild product="Sandcastle Help File Builder and Tools" version="2015.7.25.0" projectFile="C:\projects\pelorus\Pelorus.Documentation\Pelorus.Documentation.shfbproj" started="7/19/2016 3:55:42 PM">
+<buildStep step="Initializing">
+Finding tools...
+The Sandcastle tools are located in &#39;C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\Tools\&#39;
+The SHFBROOT system environment variable was not found.  This variable is usually created during installation and may require a reboot.  It has been defined temporarily for this process as: SHFBROOT=C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\Tools\
+Locating components in the following folder(s):
+    C:\projects\pelorus\packages\
+    C:\projects\pelorus\Pelorus.Documentation
+    C:\ProgramData\EWSoftware\Sandcastle Help File Builder\Components and Plug-Ins\
+    C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\Tools\
+Framework reflection data location: C:\projects\pelorus\packages\EWSoftware.SHFB.NETFramework.4.6\tools\Data\.NETFramework
+Using presentation style &#39;Markdown&#39; located in &#39;C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown&#39;
+-------------------------------
+Clearing any prior web/markdown output...
+</buildStep>
+<buildStep step="ValidatingDocumentationSources">
+Validating and copying documentation source information
+Source: C:\projects\pelorus\Pelorus.Core\bin\Debug\Pelorus.Core.dll
+    Found assembly &#39;C:\projects\pelorus\Pelorus.Core\bin\Debug\Pelorus.Core.dll&#39;
+Source: C:\projects\pelorus\Pelorus.Core\bin\Debug\Pelorus.Core.xml
+Source: C:\projects\pelorus\Pelorus.Data.EntityFramework\bin\Debug\Pelorus.Data.EntityFramework.dll
+    Found assembly &#39;C:\projects\pelorus\Pelorus.Data.EntityFramework\bin\Debug\Pelorus.Data.EntityFramework.dll&#39;
+Source: C:\projects\pelorus\Pelorus.Data.EntityFramework\bin\Debug\Pelorus.Data.EntityFramework.xml
+Source: C:\projects\pelorus\Pelorus.ServiceModel\bin\Debug\Pelorus.ServiceModel.dll
+    Found assembly &#39;C:\projects\pelorus\Pelorus.ServiceModel\bin\Debug\Pelorus.ServiceModel.dll&#39;
+Source: C:\projects\pelorus\Pelorus.ServiceModel\bin\Debug\Pelorus.ServiceModel.xml
+Source: C:\projects\pelorus\Pelorus.Unity\bin\Debug\Pelorus.Unity.dll
+    Found assembly &#39;C:\projects\pelorus\Pelorus.Unity\bin\Debug\Pelorus.Unity.dll&#39;
+Source: C:\projects\pelorus\Pelorus.Unity\bin\Debug\Pelorus.Unity.xml
+Source: C:\projects\pelorus\Pelorus.Web\bin\Debug\Pelorus.Web.dll
+    Found assembly &#39;C:\projects\pelorus\Pelorus.Web\bin\Debug\Pelorus.Web.dll&#39;
+Source: C:\projects\pelorus\Pelorus.Web\bin\Debug\Pelorus.Web.xml
+
+References to include (excluding framework assemblies):
+    C:\projects\pelorus\Pelorus.Core\bin\Debug\Pelorus.Core.dll
+    C:\projects\pelorus\Pelorus.Data.EntityFramework\bin\Debug\Pelorus.Data.EntityFramework.dll
+    C:\projects\pelorus\Pelorus.ServiceModel\bin\Debug\Pelorus.ServiceModel.dll
+    C:\projects\pelorus\Pelorus.Unity\bin\Debug\Pelorus.Unity.dll
+    C:\projects\pelorus\Pelorus.Web\bin\Debug\Pelorus.Web.dll
+
+Copying XML comments files
+    C:\projects\pelorus\Pelorus.Core\bin\Debug\Pelorus.Core.xml -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Pelorus.Core.xml
+    C:\projects\pelorus\Pelorus.Data.EntityFramework\bin\Debug\Pelorus.Data.EntityFramework.xml -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Pelorus.Data.EntityFramework.xml
+    C:\projects\pelorus\Pelorus.ServiceModel\bin\Debug\Pelorus.ServiceModel.xml -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Pelorus.ServiceModel.xml
+    C:\projects\pelorus\Pelorus.Unity\bin\Debug\Pelorus.Unity.xml -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Pelorus.Unity.xml
+    C:\projects\pelorus\Pelorus.Web\bin\Debug\Pelorus.Web.xml -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Pelorus.Web.xml
+</buildStep>
+<buildStep step="GenerateSharedContent">
+Generating shared content files (en-US, English (United States))...
+    Last step completed in 00:00:00.0469
+</buildStep>
+<buildStep step="GenerateApiFilter">
+Generating API filter for MRefBuilder...
+    Last step completed in 00:00:00.0000
+</buildStep>
+<buildStep step="GenerateReflectionInfo">
+Generating reflection information...
+[C:\Program Files (x86)\MSBuild\14.0\bin\MSBuild.exe - GenerateRefInfo.proj]
+Build started 7/19/2016 3:55:45 PM.
+The target &quot;_ConvertPdbFiles&quot; listed in a BeforeTargets attribute at &quot;C:\Program Files (x86)\MSBuild\14.0\Microsoft.Common.targets\ImportAfter\Xamarin.Common.targets (34,37)&quot; does not exist in the project, and will be ignored.
+The target &quot;_CollectPdbFiles&quot; listed in an AfterTargets attribute at &quot;C:\Program Files (x86)\MSBuild\14.0\Microsoft.Common.targets\ImportAfter\Xamarin.Common.targets (34,70)&quot; does not exist in the project, and will be ignored.
+The target &quot;_CollectMdbFiles&quot; listed in a BeforeTargets attribute at &quot;C:\Program Files (x86)\MSBuild\14.0\Microsoft.Common.targets\ImportAfter\Xamarin.Common.targets (41,38)&quot; does not exist in the project, and will be ignored.
+The target &quot;_CopyMdbFiles&quot; listed in an AfterTargets attribute at &quot;C:\Program Files (x86)\MSBuild\14.0\Microsoft.Common.targets\ImportAfter\Xamarin.Common.targets (41,71)&quot; does not exist in the project, and will be ignored.
+Project &quot;C:\projects\pelorus\Pelorus.Documentation\Help\Working\GenerateRefInfo.proj&quot; on node 1 (default targets).
+PrepareForBuild:
+  Creating directory &quot;obj\Debug\&quot;.
+GenerateRefInfo:
+  MRefBuilder (v2015.7.25.0)
+  Copyright c 2006-2015, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright c 2006-2015, Eric Woodruff, All Rights Reserved.
+  Loaded 5 assemblies for reflection and 6 dependency assemblies.
+  Wrote information on 16 namespaces, 68 types, and 435 members
+  Copying file from &quot;reflection.org&quot; to &quot;reflection.all&quot;.
+  XslTransform (v2015.7.25.0)
+  Copyright c 2006-2015, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright c 2006-2015, Eric Woodruff, All Rights Reserved.
+  Applying XSL transformation &#39;C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\Tools\ProductionTransforms\MergeDuplicates.xsl&#39;.
+Done Building Project &quot;C:\projects\pelorus\Pelorus.Documentation\Help\Working\GenerateRefInfo.proj&quot; (default targets).
+
+Build succeeded.
+
+Time Elapsed 00:00:04.99
+    Last step completed in 00:00:05.0562
+</buildStep>
+<buildStep step="TransformReflectionInfo">
+Transforming reflection output...
+[C:\Program Files (x86)\MSBuild\14.0\bin\MSBuild.exe - TransformManifest.proj]
+Build started 7/19/2016 3:55:50 PM.
+Project &quot;C:\projects\pelorus\Pelorus.Documentation\Help\Working\TransformManifest.proj&quot; on node 1 (default targets).
+TransformManifest:
+  XslTransform (v2015.7.25.0)
+  Copyright c 2006-2015, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright c 2006-2015, Eric Woodruff, All Rights Reserved.
+  Applying XSL transformation &#39;C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\Tools\\ProductionTransforms\ApplyVSDocModel.xsl&#39;.
+  Copying file from &quot;reflection.xml&quot; to &quot;reflection.nofilenames&quot;.
+  XslTransform (v2015.7.25.0)
+  Copyright c 2006-2015, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright c 2006-2015, Eric Woodruff, All Rights Reserved.
+  Applying XSL transformation &#39;C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\Tools\ProductionTransforms\AddFilenames.xsl&#39;.
+    Unique name 2CCFD3AA generated for M:Pelorus.Core.Enums.Parse``1(System.String,System.Boolean)
+    Unique name 4C8C0CF7 generated for M:Pelorus.Core.MathExtensions.Truncate(System.Double,System.Int32)
+    Unique name D7F10CF7 generated for M:Pelorus.Core.MathExtensions.Truncate(System.Single,System.Int32)
+    Unique name A2ED9621 generated for M:Pelorus.Core.Configuration.BaseConfigurationElementCollection`1.#ctor(System.String,System.Boolean)
+    Unique name 7B48E7B8 generated for M:Pelorus.Core.Data.IBaseReadOnlyRepository.GetAll``1(System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}})
+    Unique name 840CA4EF generated for M:Pelorus.Core.Data.IBaseReadOnlyRepository.GetAllAsync``1(System.Threading.CancellationToken)
+    Unique name 78E3D65 generated for M:Pelorus.Core.Data.IBaseReadOnlyRepository.GetCount``1(System.Int32,System.Int32)
+    Unique name 78E3D68 generated for M:Pelorus.Core.Data.IBaseReadOnlyRepository.GetCount``1(System.Int32,System.Int32,System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}})
+    Unique name 78E3D67 generated for M:Pelorus.Core.Data.IBaseReadOnlyRepository.GetCount``1(System.Int32,System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}})
+    Unique name 4D3D93F7 generated for M:Pelorus.Core.Data.IBaseReadOnlyRepository.GetCountAsync``1(System.Int32,System.Int32,System.Threading.CancellationToken)
+    Unique name 4D4093F7 generated for M:Pelorus.Core.Data.IBaseReadOnlyRepository.GetCountAsync``1(System.Int32,System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}},System.Threading.CancellationToken)
+    Unique name 4D3F93F7 generated for M:Pelorus.Core.Data.IBaseReadOnlyRepository.GetCountAsync``1(System.Int32,System.Threading.CancellationToken)
+    Unique name 5846925D generated for M:Pelorus.Core.Data.IBaseRepository.Update``1(``0,System.Collections.Generic.IEnumerable{System.Linq.Expressions.Expression{System.Func{``0,System.Object}}})
+    Unique name 403CF02E generated for M:Pelorus.Core.Data.IBaseRepository.Update``1(``0,System.Linq.Expressions.Expression{System.Func{``0,System.Object}}[])
+    Unique name AACCF0DC generated for M:Pelorus.Core.Data.IBaseRepository.UpdateAsync``1(``0,System.Threading.CancellationToken)
+    Unique name 1F67F0DC generated for M:Pelorus.Core.Data.IBaseRepository.UpdateAsync``1(``0,System.Threading.CancellationToken,System.Linq.Expressions.Expression{System.Func{``0,System.Object}}[])
+    Unique name 9C581399 generated for M:Pelorus.Core.Diagnostics.BaseTraceListener.TraceData(System.Diagnostics.TraceEventCache,System.String,System.Diagnostics.TraceEventType,System.Int32,System.Object[])
+    Unique name F020B26 generated for M:Pelorus.Core.Diagnostics.BaseTraceListener.TraceEvent(System.Diagnostics.TraceEventCache,System.String,System.Diagnostics.TraceEventType,System.Int32,System.String)
+    Unique name F020B27 generated for M:Pelorus.Core.Diagnostics.BaseTraceListener.TraceEvent(System.Diagnostics.TraceEventCache,System.String,System.Diagnostics.TraceEventType,System.Int32,System.String,System.Object[])
+    Unique name E25375D7 generated for M:Pelorus.Core.Diagnostics.Logging.LogEvent(System.Diagnostics.TraceEventType,System.Int32,System.String)
+    Unique name E25375DA generated for M:Pelorus.Core.Diagnostics.Logging.LogEvent(System.Diagnostics.TraceEventType,System.Int32,System.String,System.Object[])
+    Unique name A6DF52E7 generated for M:Pelorus.Core.Diagnostics.Logging.LogInformation(System.String,System.Object[])
+    Unique name 1195D7CB generated for M:Pelorus.Core.IoC.BaseInitializer.InitializeContainer(System.String)
+    Unique name 86950F17 generated for M:Pelorus.Core.Localization.LocalizeProxy.#ctor(System.Object,System.TimeZoneInfo,System.Type)
+    Unique name 813F8961 generated for M:Pelorus.Core.Localization.LocalizerIgnoreAttribute.#ctor(System.String)
+    Unique name 2F19C952 generated for M:Pelorus.Core.Reflection.MethodInfoExtensions.HasAttribute``1(System.Reflection.MethodInfo,System.Boolean)
+    Unique name EBBE9B0 generated for M:Pelorus.Core.Reflection.PropertyInfoExtensions.HasAttribute``1(System.Reflection.PropertyInfo,System.Boolean)
+    Unique name 1FE08385 generated for M:Pelorus.Core.Reflection.TypeExtensions.Method``1(System.Type,System.String)
+    Unique name 5B1C2E3A generated for M:Pelorus.Core.Synchronization.DistributedMutualExclusion.#ctor(System.String,System.Int32)
+    Unique name 6B9ADC6F generated for M:Pelorus.Core.Synchronization.MutualExclusion.Dispose(System.Boolean)
+    Unique name 7A543DAC generated for M:Pelorus.Core.Xml.Serialization.XmlSchemaPropertyConfiguration`2.IsArray(System.String)
+    Unique name 624A9B7D generated for M:Pelorus.Core.Xml.Serialization.XmlSchemaPropertyConfiguration`2.IsArray(System.String,System.String)
+    Unique name C6ED1DFE generated for M:Pelorus.Core.Xml.Serialization.XmlSchemaPropertyConfiguration`2.IsArrayItem(System.String)
+    Unique name DEF6C02D generated for M:Pelorus.Core.Xml.Serialization.XmlSchemaPropertyConfiguration`2.IsArrayItem(System.String,System.Boolean)
+    Unique name 819E34C8 generated for M:Pelorus.Core.Xml.Serialization.XmlSchemaPropertyConfiguration`2.IsArrayItem(System.String,System.String)
+    Unique name AEE37BCF generated for M:Pelorus.Core.Xml.Serialization.XmlSchemaPropertyConfiguration`2.IsArrayItem(System.String,System.String,System.Boolean)
+    Unique name F684C49C generated for M:Pelorus.Core.Xml.Serialization.XmlSchemaPropertyConfiguration`2.IsAttribute(System.String)
+    Unique name 992C3937 generated for M:Pelorus.Core.Xml.Serialization.XmlSchemaPropertyConfiguration`2.IsAttribute(System.String,System.String)
+    Unique name 76FE0957 generated for M:Pelorus.Core.Xml.Serialization.XmlSchemaPropertyConfiguration`2.IsElement(System.String)
+    Unique name 76FE0956 generated for M:Pelorus.Core.Xml.Serialization.XmlSchemaPropertyConfiguration`2.IsElement(System.String,System.Boolean)
+    Unique name 76FE0955 generated for M:Pelorus.Core.Xml.Serialization.XmlSchemaPropertyConfiguration`2.IsElement(System.String,System.String)
+    Unique name 76FE0954 generated for M:Pelorus.Core.Xml.Serialization.XmlSchemaPropertyConfiguration`2.IsElement(System.String,System.String,System.Boolean)
+    Unique name 48707486 generated for M:Pelorus.Core.Xml.Serialization.XmlSchemaPropertyConfiguration`2.IsEnum(System.String)
+    Unique name 6195E592 generated for M:Pelorus.Core.Xml.Serialization.XmlSerializerContext.Deserialize``1(System.IO.TextReader)
+    Unique name 6192E592 generated for M:Pelorus.Core.Xml.Serialization.XmlSerializerContext.Deserialize``1(System.Xml.XmlReader)
+    Unique name 6193E592 generated for M:Pelorus.Core.Xml.Serialization.XmlSerializerContext.Deserialize``1(System.Xml.XmlReader,System.String)
+    Unique name 6190E592 generated for M:Pelorus.Core.Xml.Serialization.XmlSerializerContext.Deserialize``1(System.Xml.XmlReader,System.String,System.Xml.Serialization.XmlDeserializationEvents)
+    Unique name 6191E592 generated for M:Pelorus.Core.Xml.Serialization.XmlSerializerContext.Deserialize``1(System.Xml.XmlReader,System.Xml.Serialization.XmlDeserializationEvents)
+    Unique name A9660DE4 generated for M:Pelorus.Core.Xml.Serialization.XmlSerializerContext.Entity``1(System.String)
+    Unique name CD2F76EA generated for M:Pelorus.Core.Xml.Serialization.XmlSerializerContext.Serialize(System.IO.Stream,System.Object,System.Xml.Serialization.XmlSerializerNamespaces)
+    Unique name CD2F76EB generated for M:Pelorus.Core.Xml.Serialization.XmlSerializerContext.Serialize(System.IO.TextWriter,System.Object)
+    Unique name CD2F76EC generated for M:Pelorus.Core.Xml.Serialization.XmlSerializerContext.Serialize(System.IO.TextWriter,System.Object,System.Xml.Serialization.XmlSerializerNamespaces)
+    Unique name CD2F76E5 generated for M:Pelorus.Core.Xml.Serialization.XmlSerializerContext.Serialize(System.Xml.XmlWriter,System.Object)
+    Unique name CD2F76E6 generated for M:Pelorus.Core.Xml.Serialization.XmlSerializerContext.Serialize(System.Xml.XmlWriter,System.Object,System.Xml.Serialization.XmlSerializerNamespaces)
+    Unique name CD2F76E7 generated for M:Pelorus.Core.Xml.Serialization.XmlSerializerContext.Serialize(System.Xml.XmlWriter,System.Object,System.Xml.Serialization.XmlSerializerNamespaces,System.String)
+    Unique name CD2F76E8 generated for M:Pelorus.Core.Xml.Serialization.XmlSerializerContext.Serialize(System.Xml.XmlWriter,System.Object,System.Xml.Serialization.XmlSerializerNamespaces,System.String,System.String)
+    Unique name F5368E46 generated for M:Pelorus.Data.EntityFramework.BaseReadOnlyRepository.Dispose(System.Boolean)
+    Unique name C813519 generated for M:Pelorus.Data.EntityFramework.BaseReadOnlyRepository.GetAll``1(System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}})
+    Unique name BA6D0396 generated for M:Pelorus.Data.EntityFramework.BaseReadOnlyRepository.GetAllAsync``1(System.Threading.CancellationToken)
+    Unique name 374B8B71 generated for M:Pelorus.Data.EntityFramework.BaseReadOnlyRepository.GetCount``1(System.Int32,System.Int32)
+    Unique name 1F41E942 generated for M:Pelorus.Data.EntityFramework.BaseReadOnlyRepository.GetCount``1(System.Int32,System.Int32,System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}})
+    Unique name 7C9A74A7 generated for M:Pelorus.Data.EntityFramework.BaseReadOnlyRepository.GetCount``1(System.Int32,System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}})
+    Unique name CED9DD23 generated for M:Pelorus.Data.EntityFramework.BaseReadOnlyRepository.GetCountAsync``1(System.Int32,System.Int32,System.Threading.CancellationToken)
+    Unique name 4374DD23 generated for M:Pelorus.Data.EntityFramework.BaseReadOnlyRepository.GetCountAsync``1(System.Int32,System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}},System.Threading.CancellationToken)
+    Unique name B80FDD23 generated for M:Pelorus.Data.EntityFramework.BaseReadOnlyRepository.GetCountAsync``1(System.Int32,System.Threading.CancellationToken)
+    Unique name E39A9154 generated for M:Pelorus.Data.EntityFramework.BaseRepository.ExecuteStoredProcedure``1(System.String,System.String,System.Collections.Generic.IDictionary{System.String,System.Object})
+    Unique name C8EA17FB generated for M:Pelorus.Data.EntityFramework.BaseRepository.ExecuteStoredProcedureAsync``1(System.String,System.Threading.CancellationToken,System.Collections.Generic.IDictionary{System.String,System.Object})
+    Unique name A3DB85B9 generated for M:Pelorus.Data.EntityFramework.BaseRepository.Update``1(``0,System.Collections.Generic.IEnumerable{System.Linq.Expressions.Expression{System.Func{``0,System.Object}}})
+    Unique name A3DB85B8 generated for M:Pelorus.Data.EntityFramework.BaseRepository.Update``1(``0,System.Linq.Expressions.Expression{System.Func{``0,System.Object}}[])
+    Unique name 89D0F195 generated for M:Pelorus.Data.EntityFramework.BaseRepository.UpdateAsync``1(``0,System.Threading.CancellationToken)
+    Unique name 89D1F195 generated for M:Pelorus.Data.EntityFramework.BaseRepository.UpdateAsync``1(``0,System.Threading.CancellationToken,System.Linq.Expressions.Expression{System.Func{``0,System.Object}}[])
+    Unique name 5EBABDEB generated for M:Pelorus.Data.EntityFramework.ContextFactory`1.Create(System.Boolean)
+    Unique name 799A2155 generated for M:Pelorus.Data.EntityFramework.ContextFactory`1.Dispose(System.Boolean)
+    Unique name 7A192C32 generated for M:Pelorus.Data.EntityFramework.EntityTypeConfigurationExtensions.ManyToMany``2(System.Data.Entity.ModelConfiguration.EntityTypeConfiguration{``0},System.Linq.Expressions.Expression{System.Func{``0,System.Collections.Generic.ICollection{``1}}},System.Linq.Expressions.Expression{System.Func{``1,System.Collections.Generic.ICollection{``0}}},System.String,System.String,System.String,System.String)
+    Unique name 31674AF1 generated for M:Pelorus.Data.EntityFramework.IContextFactory.Create(System.Boolean)
+    Unique name C80A46C1 generated for M:Pelorus.Data.EntityFramework.ModelConfigurationBase`2.ToView(System.String,System.String)
+  XslTransform (v2015.7.25.0)
+  Copyright c 2006-2015, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright c 2006-2015, Eric Woodruff, All Rights Reserved.
+  Applying XSL transformation &#39;C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\Tools\ProductionTransforms\ReflectionToManifest.xsl&#39;.
+Done Building Project &quot;C:\projects\pelorus\Pelorus.Documentation\Help\Working\TransformManifest.proj&quot; (default targets).
+
+Build succeeded.
+
+Time Elapsed 00:00:00.98
+    Last step completed in 00:00:01.0675
+</buildStep>
+<buildStep step="GenerateNamespaceSummaries">
+Generating namespace summary information...
+    Last step completed in 00:00:00.0313
+</buildStep>
+<buildStep step="CopyAdditionalContent">
+Copying additional content files...
+No additional content to copy
+    Last step completed in 00:00:00.0156
+</buildStep>
+<buildStep step="MergeTablesOfContents">
+Merging conceptual and additional tables of contents...
+    Last step completed in 00:00:00.0000
+</buildStep>
+<buildStep step="GenerateIntermediateTableOfContents">
+Generating intermediate table of contents file...
+[C:\Program Files (x86)\MSBuild\14.0\bin\MSBuild.exe - GenerateIntermediateTOC.proj]
+Build started 7/19/2016 3:55:51 PM.
+Project &quot;C:\projects\pelorus\Pelorus.Documentation\Help\Working\GenerateIntermediateTOC.proj&quot; on node 1 (default targets).
+GenerateIntermediateTOC:
+  XslTransform (v2015.7.25.0)
+  Copyright c 2006-2015, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright c 2006-2015, Eric Woodruff, All Rights Reserved.
+  Applying XSL transformation &#39;C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\Tools\\ProductionTransforms\CreateVSToc.xsl&#39;.
+Done Building Project &quot;C:\projects\pelorus\Pelorus.Documentation\Help\Working\GenerateIntermediateTOC.proj&quot; (default targets).
+
+Build succeeded.
+
+Time Elapsed 00:00:00.10
+Generating conceptual content intermediate TOC file...
+    Last step completed in 00:00:00.1719
+</buildStep>
+<buildStep step="CreateBuildAssemblerConfigs">
+Creating Sandcastle configuration files...
+    sandcastle.config
+    Last step completed in 00:00:00.3594
+</buildStep>
+<buildStep step="MergeCustomConfigs">
+Merging custom build component configurations
+C:\projects\pelorus\Pelorus.Documentation\Help\Working\sandcastle.config
+    Last step completed in 00:00:00.0000
+</buildStep>
+<buildStep step="BuildReferenceTopics">
+Building reference help topics...
+[C:\Program Files (x86)\MSBuild\14.0\bin\MSBuild.exe - BuildReferenceTopics.proj]
+Build started 7/19/2016 3:55:52 PM.
+Project &quot;C:\projects\pelorus\Pelorus.Documentation\Help\Working\BuildReferenceTopics.proj&quot; on node 1 (default targets).
+BuildReferenceTopics:
+  BuildAssembler (v2015.7.25.0)
+  Copyright c 2006-2015, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright c 2006-2015, Eric Woodruff, All Rights Reserved.
+  Loading configuration...
+  ResolveReferenceLinksComponent: The MSDN content ID cache &#39;C:\Users\appveyor\AppData\Local\EWSoftware\Sandcastle Help File Builder\Cache\MsdnContentId.cache&#39; does not exist yet.  All IDs will be looked up in this build which will slow it down.
+  Processing topics...
+BuildAssembler : warning : ShowMissingComponent: [M:Pelorus.Data.EntityFramework.BaseReadOnlyRepository.GetKeyEqualityExpression``2(``1)] Missing &lt;typeparam name=&quot;TEntity&quot;/&gt; documentation [C:\projects\pelorus\Pelorus.Documentation\Help\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Pelorus.Data.EntityFramework.BaseReadOnlyRepository.GetKeyEqualityExpression``2(``1)] Missing &lt;typeparam name=&quot;TKey&quot;/&gt; documentation [C:\projects\pelorus\Pelorus.Documentation\Help\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Pelorus.Data.EntityFramework.BaseReadOnlyRepository.PreProcessQuery``1(System.Linq.IQueryable{``0})] Missing &lt;typeparam name=&quot;TEntity&quot;/&gt; documentation [C:\projects\pelorus\Pelorus.Documentation\Help\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Pelorus.Data.EntityFramework.BaseRepository.ExecuteStoredProcedure``1(System.String,System.Collections.Generic.IDictionary{System.String,System.Object})] Missing &lt;typeparam name=&quot;TEntity&quot;/&gt; documentation [C:\projects\pelorus\Pelorus.Documentation\Help\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Pelorus.Data.EntityFramework.BaseRepository.ExecuteStoredProcedure``1(System.String,System.String,System.Collections.Generic.IDictionary{System.String,System.Object})] Missing &lt;typeparam name=&quot;TEntity&quot;/&gt; documentation [C:\projects\pelorus\Pelorus.Documentation\Help\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Pelorus.Data.EntityFramework.BaseRepository.ExecuteStoredProcedureAsync``1(System.String,System.String,System.Threading.CancellationToken,System.Collections.Generic.IDictionary{System.String,System.Object})] Missing &lt;typeparam name=&quot;TEntity&quot;/&gt; documentation [C:\projects\pelorus\Pelorus.Documentation\Help\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Pelorus.Data.EntityFramework.BaseRepository.ExecuteStoredProcedureAsync``1(System.String,System.Threading.CancellationToken,System.Collections.Generic.IDictionary{System.String,System.Object})] Missing &lt;typeparam name=&quot;TEntity&quot;/&gt; documentation [C:\projects\pelorus\Pelorus.Documentation\Help\Working\BuildReferenceTopics.proj]
+  Processed 644 topic(s)
+  7 warning(s)
+  CopyFromIndexComponent: &quot;reflection&quot; in-memory cache entries used: 15 of 15.
+  CopyFromIndexComponent: &quot;comments&quot; in-memory cache entries used: 10 of 30.
+  ResolveReferenceLinksComponent: New MSDN content ID cache size: 243 entries
+Done Building Project &quot;C:\projects\pelorus\Pelorus.Documentation\Help\Working\BuildReferenceTopics.proj&quot; (default targets).
+
+Build succeeded.
+
+Time Elapsed 00:01:08.81
+    Last step completed in 00:01:08.9654
+</buildStep>
+<buildStep step="CombiningIntermediateTocFiles">
+Combining conceptual and API intermediate TOC files...
+    Last step completed in 00:00:00.0156
+</buildStep>
+<buildStep step="CopyStandardHelpContent">
+Copying standard help content...
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\AlertCaution.png -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\AlertCaution.png
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\AlertNote.png -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\AlertNote.png
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\AlertSecurity.png -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\AlertSecurity.png
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\CFW.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\CFW.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\CodeExample.png -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\CodeExample.png
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\privclass.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\privclass.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\privdelegate.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\privdelegate.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\privenumeration.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\privenumeration.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\privevent.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\privevent.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\privextension.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\privextension.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\privfield.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\privfield.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\privinterface.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\privinterface.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\privmethod.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\privmethod.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\privproperty.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\privproperty.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\privstructure.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\privstructure.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\protclass.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\protclass.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\protdelegate.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\protdelegate.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\protenumeration.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\protenumeration.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\protevent.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\protevent.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\protextension.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\protextension.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\protfield.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\protfield.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\protinterface.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\protinterface.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\protmethod.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\protmethod.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\protoperator.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\protoperator.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\protproperty.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\protproperty.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\protstructure.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\protstructure.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\pubclass.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\pubclass.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\pubdelegate.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\pubdelegate.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\pubenumeration.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\pubenumeration.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\pubevent.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\pubevent.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\pubextension.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\pubextension.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\pubfield.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\pubfield.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\pubinterface.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\pubinterface.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\pubmethod.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\pubmethod.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\puboperator.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\puboperator.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\pubproperty.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\pubproperty.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\pubstructure.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\pubstructure.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\slMobile.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\slMobile.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\static.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\static.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\xna.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\xna.gif
+C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\MarkdownContent\_Footer.md -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\_Footer.md
+    Last step completed in 00:00:00.1875
+</buildStep>
+<buildStep step="GenerateHelpFormatTableOfContents">
+Executing informational Generate Table of Contents build step for plug-ins (not used for Markdown)
+    Last step completed in 00:00:00.0000
+</buildStep>
+<buildStep step="GenerateHelpProject">
+Executing informational Generate Help Project build step for plug-ins (not used for Markdown)
+    Last step completed in 00:00:00.0000
+</buildStep>
+<buildStep step="CompilingHelpFile">
+Generating markdown content...
+[C:\Program Files (x86)\MSBuild\14.0\bin\MSBuild.exe - GenerateMarkdownContent.proj]
+  500 topics generated
+  Finished generating 644 topics
+  Copying content to output folder...
+  Copied 500 files
+  Finished copying 687 files
+    Last step completed in 00:00:01.2491
+</buildStep>
+<buildStep step="CleanIntermediates">
+Removing intermediate files...
+    Last step completed in 00:00:00.0625
+</buildStep>
+<buildStep step="Completed">
+
+Build completed successfully at 7/19/2016 3:57:02 PM.  Total time: 00:01:19.9334
+
+</buildStep>
+</shfbBuild>
