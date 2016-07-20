@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<shfbBuild product="Sandcastle Help File Builder and Tools" version="2015.7.25.0" projectFile="C:\projects\pelorus\Pelorus.Documentation\Pelorus.Documentation.shfbproj" started="7/20/2016 3:02:10 PM">
+<shfbBuild product="Sandcastle Help File Builder and Tools" version="2015.7.25.0" projectFile="C:\projects\pelorus\Pelorus.Documentation\Pelorus.Documentation.shfbproj" started="7/20/2016 4:22:15 PM">
 <buildStep step="Initializing">
 Finding tools...
 The Sandcastle tools are located in &#39;C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\Tools\&#39;
@@ -48,16 +48,16 @@ Copying XML comments files
 </buildStep>
 <buildStep step="GenerateSharedContent">
 Generating shared content files (en-US, English (United States))...
-    Last step completed in 00:00:00.0312
+    Last step completed in 00:00:00.0156
 </buildStep>
 <buildStep step="GenerateApiFilter">
 Generating API filter for MRefBuilder...
-    Last step completed in 00:00:00.0000
+    Last step completed in 00:00:00.0156
 </buildStep>
 <buildStep step="GenerateReflectionInfo">
 Generating reflection information...
 [C:\Program Files (x86)\MSBuild\14.0\bin\MSBuild.exe - GenerateRefInfo.proj]
-Build started 7/20/2016 3:02:12 PM.
+Build started 7/20/2016 4:22:17 PM.
 The target &quot;_ConvertPdbFiles&quot; listed in a BeforeTargets attribute at &quot;C:\Program Files (x86)\MSBuild\14.0\Microsoft.Common.targets\ImportAfter\Xamarin.Common.targets (34,37)&quot; does not exist in the project, and will be ignored.
 The target &quot;_CollectPdbFiles&quot; listed in an AfterTargets attribute at &quot;C:\Program Files (x86)\MSBuild\14.0\Microsoft.Common.targets\ImportAfter\Xamarin.Common.targets (34,70)&quot; does not exist in the project, and will be ignored.
 The target &quot;_CollectMdbFiles&quot; listed in a BeforeTargets attribute at &quot;C:\Program Files (x86)\MSBuild\14.0\Microsoft.Common.targets\ImportAfter\Xamarin.Common.targets (41,38)&quot; does not exist in the project, and will be ignored.
@@ -70,7 +70,7 @@ GenerateRefInfo:
   Copyright c 2006-2015, Microsoft Corporation, All Rights Reserved.
   Portions Copyright c 2006-2015, Eric Woodruff, All Rights Reserved.
   Loaded 5 assemblies for reflection and 6 dependency assemblies.
-  Wrote information on 16 namespaces, 68 types, and 435 members
+  Wrote information on 16 namespaces, 68 types, and 437 members
   Copying file from &quot;reflection.org&quot; to &quot;reflection.all&quot;.
   XslTransform (v2015.7.25.0)
   Copyright c 2006-2015, Microsoft Corporation, All Rights Reserved.
@@ -80,13 +80,13 @@ Done Building Project &quot;C:\projects\pelorus\Pelorus.Documentation\Help\Worki
 
 Build succeeded.
 
-Time Elapsed 00:00:03.45
-    Last step completed in 00:00:03.5451
+Time Elapsed 00:00:03.51
+    Last step completed in 00:00:03.5950
 </buildStep>
 <buildStep step="TransformReflectionInfo">
 Transforming reflection output...
 [C:\Program Files (x86)\MSBuild\14.0\bin\MSBuild.exe - TransformManifest.proj]
-Build started 7/20/2016 3:02:16 PM.
+Build started 7/20/2016 4:22:21 PM.
 Project &quot;C:\projects\pelorus\Pelorus.Documentation\Help\Working\TransformManifest.proj&quot; on node 1 (default targets).
 TransformManifest:
   XslTransform (v2015.7.25.0)
@@ -182,12 +182,12 @@ Done Building Project &quot;C:\projects\pelorus\Pelorus.Documentation\Help\Worki
 
 Build succeeded.
 
-Time Elapsed 00:00:00.75
-    Last step completed in 00:00:00.8322
+Time Elapsed 00:00:00.82
+    Last step completed in 00:00:00.9091
 </buildStep>
 <buildStep step="GenerateNamespaceSummaries">
 Generating namespace summary information...
-    Last step completed in 00:00:00.0469
+    Last step completed in 00:00:00.0625
 </buildStep>
 <buildStep step="CopyAdditionalContent">
 Copying additional content files...
@@ -201,7 +201,7 @@ Merging conceptual and additional tables of contents...
 <buildStep step="GenerateIntermediateTableOfContents">
 Generating intermediate table of contents file...
 [C:\Program Files (x86)\MSBuild\14.0\bin\MSBuild.exe - GenerateIntermediateTOC.proj]
-Build started 7/20/2016 3:02:17 PM.
+Build started 7/20/2016 4:22:22 PM.
 Project &quot;C:\projects\pelorus\Pelorus.Documentation\Help\Working\GenerateIntermediateTOC.proj&quot; on node 1 (default targets).
 GenerateIntermediateTOC:
   XslTransform (v2015.7.25.0)
@@ -214,12 +214,12 @@ Build succeeded.
 
 Time Elapsed 00:00:00.10
 Generating conceptual content intermediate TOC file...
-    Last step completed in 00:00:00.1719
+    Last step completed in 00:00:00.1562
 </buildStep>
 <buildStep step="CreateBuildAssemblerConfigs">
 Creating Sandcastle configuration files...
     sandcastle.config
-    Last step completed in 00:00:00.3022
+    Last step completed in 00:00:00.2685
 </buildStep>
 <buildStep step="MergeCustomConfigs">
 Merging custom build component configurations
@@ -229,7 +229,7 @@ C:\projects\pelorus\Pelorus.Documentation\Help\Working\sandcastle.config
 <buildStep step="BuildReferenceTopics">
 Building reference help topics...
 [C:\Program Files (x86)\MSBuild\14.0\bin\MSBuild.exe - BuildReferenceTopics.proj]
-Build started 7/20/2016 3:02:17 PM.
+Build started 7/20/2016 4:22:22 PM.
 Project &quot;C:\projects\pelorus\Pelorus.Documentation\Help\Working\BuildReferenceTopics.proj&quot; on node 1 (default targets).
 BuildReferenceTopics:
   BuildAssembler (v2015.7.25.0)
@@ -240,12 +240,12 @@ BuildReferenceTopics:
   Processing topics...
 BuildAssembler : warning : ShowMissingComponent: [M:Pelorus.Data.EntityFramework.BaseReadOnlyRepository.GetKeyEqualityExpression``2(``1)] Missing &lt;typeparam name=&quot;TEntity&quot;/&gt; documentation [C:\projects\pelorus\Pelorus.Documentation\Help\Working\BuildReferenceTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Pelorus.Data.EntityFramework.BaseReadOnlyRepository.GetKeyEqualityExpression``2(``1)] Missing &lt;typeparam name=&quot;TKey&quot;/&gt; documentation [C:\projects\pelorus\Pelorus.Documentation\Help\Working\BuildReferenceTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:Pelorus.Data.EntityFramework.BaseReadOnlyRepository.PreProcessQuery``1(System.Linq.IQueryable{``0})] Missing &lt;typeparam name=&quot;TEntity&quot;/&gt; documentation [C:\projects\pelorus\Pelorus.Documentation\Help\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Pelorus.Data.EntityFramework.BaseReadOnlyRepository.PreRunQuery``1(System.Linq.IQueryable{``0})] Missing &lt;typeparam name=&quot;TEntity&quot;/&gt; documentation [C:\projects\pelorus\Pelorus.Documentation\Help\Working\BuildReferenceTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Pelorus.Data.EntityFramework.BaseRepository.ExecuteStoredProcedure``1(System.String,System.Collections.Generic.IDictionary{System.String,System.Object})] Missing &lt;typeparam name=&quot;TEntity&quot;/&gt; documentation [C:\projects\pelorus\Pelorus.Documentation\Help\Working\BuildReferenceTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Pelorus.Data.EntityFramework.BaseRepository.ExecuteStoredProcedure``1(System.String,System.String,System.Collections.Generic.IDictionary{System.String,System.Object})] Missing &lt;typeparam name=&quot;TEntity&quot;/&gt; documentation [C:\projects\pelorus\Pelorus.Documentation\Help\Working\BuildReferenceTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Pelorus.Data.EntityFramework.BaseRepository.ExecuteStoredProcedureAsync``1(System.String,System.String,System.Threading.CancellationToken,System.Collections.Generic.IDictionary{System.String,System.Object})] Missing &lt;typeparam name=&quot;TEntity&quot;/&gt; documentation [C:\projects\pelorus\Pelorus.Documentation\Help\Working\BuildReferenceTopics.proj]
 BuildAssembler : warning : ShowMissingComponent: [M:Pelorus.Data.EntityFramework.BaseRepository.ExecuteStoredProcedureAsync``1(System.String,System.Threading.CancellationToken,System.Collections.Generic.IDictionary{System.String,System.Object})] Missing &lt;typeparam name=&quot;TEntity&quot;/&gt; documentation [C:\projects\pelorus\Pelorus.Documentation\Help\Working\BuildReferenceTopics.proj]
-  Processed 644 topic(s)
+  Processed 646 topic(s)
   7 warning(s)
   CopyFromIndexComponent: &quot;reflection&quot; in-memory cache entries used: 15 of 15.
   CopyFromIndexComponent: &quot;comments&quot; in-memory cache entries used: 10 of 30.
@@ -254,8 +254,8 @@ Done Building Project &quot;C:\projects\pelorus\Pelorus.Documentation\Help\Worki
 
 Build succeeded.
 
-Time Elapsed 00:01:25.87
-    Last step completed in 00:01:25.9862
+Time Elapsed 00:01:34.24
+    Last step completed in 00:01:34.3468
 </buildStep>
 <buildStep step="CombiningIntermediateTocFiles">
 Combining conceptual and API intermediate TOC files...
@@ -304,7 +304,7 @@ C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\M
 C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\static.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\static.gif
 C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\media\xna.gif -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\media\xna.gif
 C:\projects\pelorus\packages\SHFB.Patched.2015.7.25.0\tools\PresentationStyles\Markdown\MarkdownContent\_Footer.md -&gt; C:\projects\pelorus\Pelorus.Documentation\Help\Working\Output\Markdown\_Footer.md
-    Last step completed in 00:00:00.1875
+    Last step completed in 00:00:00.1719
 </buildStep>
 <buildStep step="GenerateHelpFormatTableOfContents">
 Executing informational Generate Table of Contents build step for plug-ins (not used for Markdown)
@@ -318,19 +318,19 @@ Executing informational Generate Help Project build step for plug-ins (not used 
 Generating markdown content...
 [C:\Program Files (x86)\MSBuild\14.0\bin\MSBuild.exe - GenerateMarkdownContent.proj]
   500 topics generated
-  Finished generating 644 topics
+  Finished generating 646 topics
   Copying content to output folder...
   Copied 500 files
-  Finished copying 687 files
-    Last step completed in 00:00:01.3019
+  Finished copying 689 files
+    Last step completed in 00:00:01.2592
 </buildStep>
 <buildStep step="CleanIntermediates">
 Removing intermediate files...
-    Last step completed in 00:00:00.0625
+    Last step completed in 00:00:00.0782
 </buildStep>
 <buildStep step="Completed">
 
-Build completed successfully at 7/20/2016 3:03:45 PM.  Total time: 00:01:34.7683
+Build completed successfully at 7/20/2016 4:23:58 PM.  Total time: 00:01:43.1734
 
 </buildStep>
 </shfbBuild>

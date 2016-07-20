@@ -3,7 +3,7 @@
 
 Gets the schema and name the table that that TEntity is mapped to in the data context.
 
-**Namespace:**&nbsp;<a href="55312241">Pelorus.Data.EntityFramework</a><br />**Assembly:**&nbsp;Pelorus.Data.EntityFramework (in Pelorus.Data.EntityFramework.dll) Version: 1.0.1.1 (1.0.0.0)
+**Namespace:**&nbsp;<a href="55312241">Pelorus.Data.EntityFramework</a><br />**Assembly:**&nbsp;Pelorus.Data.EntityFramework (in Pelorus.Data.EntityFramework.dll) Version: 1.0.1.2 (1.0.0.0)
 
 ## Syntax
 

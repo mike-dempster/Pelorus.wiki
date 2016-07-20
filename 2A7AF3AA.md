@@ -6,7 +6,7 @@ Base class for Entity Framework entity configuration classes.
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;<a href="http://msdn2.microsoft.com/en-us/library/gg679411" target="_blank">StructuralTypeConfiguration</a>(*TEntity*)<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://msdn2.microsoft.com/en-us/library/gg696117" target="_blank">EntityTypeConfiguration</a>(*TEntity*)<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Pelorus.Data.EntityFramework.ModelConfigurationBase(TEntity, TKey)<br />
-**Namespace:**&nbsp;<a href="55312241">Pelorus.Data.EntityFramework</a><br />**Assembly:**&nbsp;Pelorus.Data.EntityFramework (in Pelorus.Data.EntityFramework.dll) Version: 1.0.1.1 (1.0.0.0)
+**Namespace:**&nbsp;<a href="55312241">Pelorus.Data.EntityFramework</a><br />**Assembly:**&nbsp;Pelorus.Data.EntityFramework (in Pelorus.Data.EntityFramework.dll) Version: 1.0.1.2 (1.0.0.0)
 
 ## Syntax
 
